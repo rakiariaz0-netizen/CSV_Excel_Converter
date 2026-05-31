@@ -1,0 +1,8 @@
+2026-05-31 18:31:09,785 - ERROR - Invalid value 'N/A' for dtype 'float64'
+2026-05-31 18:32:33,118 - ERROR - Invalid value 'N/A' for dtype 'float64'
+2026-05-31 18:35:32,041 - INFO - Successfully converted sample.csv -> output.xlsx
+2026-05-31 18:38:20,603 - ERROR - [Errno 13] Permission denied: 'output.xlsx'
+2026-05-31 18:44:27,151 - ERROR - [Errno 13] Permission denied: 'output.xlsx'
+2026-05-31 18:46:17,847 - INFO - Successfully converted sample.csv -> output.xlsx
+2026-05-31 18:52:51,977 - INFO - Successfully converted sample.csv -> output.xlsx
+2026-05-31 18:55:23,925 - INFO - Successfully converted sample.csv -> output.xlsx
